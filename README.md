@@ -3,10 +3,15 @@ WSU · ECE 4680 · Final Project
 Neil Acker, Salem Al-Hadrusi, and Lance Farrell
 
 We built a 32-bit multicycle processor in Verilog that runs seven MIPS instructions and two custom instructions. An FSM controls the datapath and takes three to five clock cycles per instruction. The processor has 32 registers and shares 4 KB of memory between instructions and data.
+
 Supported instructions:
+
 Arithmetic	ADD, SUB, ADDI
+
 Memory	LW, SW
+
 Conditional branches	BEQ, BNE
+
 Our two custom instructions combine memory access with addition.
 - LWA rd, rs, rt loads a word from the address in rs, adds the value in rt, and writes the result to rd.
 - SWA rt, rs, imm adds a signed immediate to the value in rs and stores the result at the address in rt.
