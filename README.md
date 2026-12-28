@@ -2,6 +2,8 @@ Multicycle MIPS Processor in Verilog
 WSU · ECE 4680 · Final Project
 Neil Acker, Salem Al-Hadrusi, and Lance Farrell
 
+Youtube video Link: [https://youtu.be/Dr7V1zoHFgA?si=alRWW1d7OJui2AOk](URL) 
+
 We built a 32-bit multicycle processor in Verilog that runs seven MIPS instructions and two custom instructions. An FSM controls the datapath and takes three to five clock cycles per instruction. The processor has 32 registers and shares 4 KB of memory between instructions and data.
 
 Supported instructions:
